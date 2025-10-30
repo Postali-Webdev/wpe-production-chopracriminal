@@ -1,0 +1,542 @@
+// banner //
+
+.banner {
+    background-position: center center !important;
+    background-size: cover !important;
+    position: relative;
+    padding-top: 30px;
+
+    .column-66,
+    .column-50 {
+        display:block;
+
+        &.featured {
+            background:$white;
+            padding:3% 4%;
+            box-sizing: border-box;
+            width:50%;
+
+            @include respond(tab-port) {
+                width:100%;
+                margin-top: 50px;
+            }
+
+            @include respond(phone) {
+                padding:40px;
+            }
+
+            p {
+                color:$blk !important;
+                max-width: 100%;
+                margin-bottom: 0;
+
+                &.notable {
+                    font-size: 14px;
+                    font-weight: bold;
+                    letter-spacing: 3px;
+                    margin-bottom: 10px;
+                }
+
+                &.reviewer {
+                    font-size: 14px;
+                    font-weight: bold;
+                    margin: 15px 0;
+                    text-transform: uppercase;
+                }
+            }
+        }
+
+        &.result {
+            width:50%;
+
+            @include respond(tab-port) {
+                width:100%;
+                margin-top: 50px;
+                margin-bottom: 90px;
+            }
+            
+            .result-main {
+                background:$white;
+                padding:5% 8%;
+
+                p {
+                    color:$blk;
+                    max-width: 100%;
+                    margin-bottom: 0;
+    
+                    &.notable {
+                        font-size: 14px;
+                        font-weight: bold;
+                        letter-spacing: 3px;
+                        margin-bottom: 10px;
+                    }
+                }
+
+                h3 {
+                    margin-top: 10px !important;
+                }
+            }
+
+            .accordions {
+                border-bottom: none;
+                position: absolute;
+
+                &_title  {
+                    padding: 0 3% 0 8%;
+                    justify-content: flex-end;
+                    height: 50px;
+                    height:80px;
+
+                    p {
+                        margin-bottom: 0;
+                        display: flex;
+
+                        span {
+                            &::after {
+                                content: "+";
+                                display: inline-block;
+                                transition: 0.2s linear;
+                                font-size: 16px;
+                                position: relative;
+                                color: #fff;
+                                font-size: 24px;
+                                margin-left: 15px;
+                                font-weight: bolder;
+                                top:auto;
+                            }
+                        }
+                    }
+                }
+
+                &_content {
+                    display: none;
+                    padding: 0px 8% 20px;
+                    text-align: left;
+                    width: 100%;
+                    box-sizing: border-box;
+
+                    p {
+                        max-width: 100%;
+                    }
+                }
+            }
+        }
+    }
+
+    p#breadcrumbs {
+        padding-top: 0;
+        font-size: 12px;
+        color:$white;
+        font-weight: normal;
+
+        @include respond (tab-land) {
+            line-height: 200%;
+            padding-bottom: 0;
+        }
+
+        .separator {
+            margin: 0 5px 0 8px;
+        }
+    }
+
+    h1 {
+        text-transform: none;
+        font-size: 60px;
+        color:$white;
+        line-height: 120%;
+        margin-bottom: 20px;
+
+        @include respond(tab-land) {
+            font-size: 54px;
+        }
+
+        @include respond(tab-port) {
+            font-size: 48px;
+        }
+
+        @include respond(phone) {
+            font-size: 42px;
+        }
+    }
+
+    p {
+        color:$white !important;
+        max-width: 70%;
+
+        @include respond (tab-land) {
+            max-width: 100%;
+        }
+
+        &.cta {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        &.blog-date {
+            margin-bottom: 10px;
+        }
+    }
+
+    @include contact-block;
+
+    .banner-gradient {
+        position: absolute;
+        top:0;
+        left:0;
+        width: 100%;
+        height: 100%;
+    }
+}
+
+// awards //
+
+.awards {
+    padding: 200px 0 50px 0;
+    position: relative;
+    margin-top: 60px;
+    &:after {
+        content: "";
+        position: absolute;
+        top: 125px;
+        left: 0;
+        background: linear-gradient(-45deg, rgba(70,37,35,1) 0%, rgba(110,73,49,1) 0%, rgba(190,143,76,1) 20%, rgba(246,226,122,1) 38%, rgba(246,242,192,1) 45%, rgba(246,226,122,1) 55%, rgba(203,155,81,1) 87%, rgba(110,73,49,1) 100%, rgba(70,37,35,1) 100%);
+        width: 100%;
+        height: 3px;
+        width: 80%;
+        left: 10%;
+    }
+    &::before {
+        position: absolute;
+        content: "Our Awards and Affiliations";
+        left: 0;
+        // left: 50%;
+        // transform: translateX(-50%);
+        // top: -40px;
+        top: 75px;
+        font-family: $sans;
+        font-size: 16px;
+        font-weight: bold;
+        white-space: nowrap;
+        width: 100%;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: $sans;
+        letter-spacing: 2.2px;
+    }
+    
+    .container {        
+        .columns {
+            .column-full {
+                justify-content: center;
+                align-items: center;
+
+                @include respond(phone) {
+                    flex-direction: column;
+                }
+
+                .award-img {
+                    max-height: 100px;
+                    max-width: 250px;
+                    height: auto;
+                    margin:10px 20px;
+
+                    @include respond(phone) {
+                        margin:20px auto;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// sidebar //
+
+.sidebar-block {
+    background: $blk;
+    padding: 20px 30px;
+    @include respond(tab-port) {
+        margin-top: 30px;
+    }
+
+    p.sidebar-more {
+        transition:$trans;
+        a {
+            font-weight: bold;
+            color: $gold;
+            &:hover {
+                text-decoration: underline;
+                & ~ span:before {
+                    color: $white;
+                }
+            }
+        }
+
+        span {
+            rotate:-90deg;
+            display:inline-block;
+            font-size: 12px;
+            margin-left: 5px;
+            transition:$trans;
+            &:before {
+                color: $gold;
+            }
+        }
+    }
+    
+
+    .sidebar-spacer {
+        height:1px;
+        display: block;
+        margin: 40px 0;
+        width: 100%;
+    }
+
+    .sidebar-header {
+        display: inline-block;
+        font-size: 24px;
+        line-height: 30px;
+        font-weight: $normal;
+        padding: 10px 0 0 0;
+        margin-bottom: 20px;
+        color:$white;
+        text-transform: uppercase;
+        letter-spacing: 1.75px;
+
+        @include respond(phone) {
+            width:100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+    }
+    
+    .testimonial-block {
+        padding: 0px;
+        box-sizing: border-box;
+        position: relative;
+        z-index: 1;
+        &:after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            padding: 5px;
+            // background: $gold-gradient;
+            z-index: 0;
+            
+            border: solid 3px $gold-gradient;
+        }
+        @include respond(phone) {
+            padding:30px;
+        }
+
+        p {
+            margin-bottom: 0;
+
+            &.testimonial {
+                font-size:16px;
+                margin-bottom: 40px;
+                font-weight: normal;
+                line-height: 145%;
+            }
+        }
+    }
+
+    .result-block {
+        p {
+            &.large {
+                margin-bottom: 10px;
+            }
+
+            &.result {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .sidebar-menu {
+        #menu-practice-areas-menu {
+            list-style-type: none;
+            margin: 0;
+
+            li {
+                margin: 0;
+                &:after {
+                    display: none;
+                }
+                a {
+                    display: block;
+                    font-size: 16px;
+                    font-weight: $normal;
+                    padding: 10px 20px 10px 0;
+                    line-height: 20px;
+                    position: relative;
+                    text-decoration: none;
+                    border-bottom: solid 1px $white;
+                    &:hover {
+                        font-weight: $normal !important;
+                    }
+                    &::after {
+                        content:"\e907";
+                        font-family: $icomoon;
+                        rotate:-90deg;
+                        display:inline-block;
+                        font-size: 12px;
+                        margin-left: 5px;
+                        position: absolute;
+                        right:0;
+                    }
+                }
+
+                &.current_page_item {
+                    a {
+                        color: $gold;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.sidebar-block.gold-bordered-sidebar {
+    padding: 0;
+    .testimonial-block {
+        position: relative;
+        padding: 8px;
+        .testimonial-interior-wrap {
+            position: relative;
+            background: $blk;
+            z-index: 2;
+            padding: 20px;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        &:before {
+            content: "";
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: $gold-gradient;
+        }
+    }
+    .sidebar-more {
+        border-bottom: solid 1px $white;
+        padding: 0 30px 30px 30px;
+        &.no-border {
+            border-bottom: 0;
+        }
+    }
+    .interior-sidebar-wrap {
+        padding: 20px 30px;
+        .sidebar-header {
+            padding: 10px 0;
+        }
+    }
+}
+
+// practice area parent blocks 
+
+#testimonial {
+    background:$white;
+
+    h2, h3, h4, p, ul li, ol li {
+        color:$white;
+    }
+    
+    p.testimonial-callout {
+        font-size: 44px;
+        font-weight: 600;
+        line-height: 115%;
+        font-family: $serif;
+        text-transform: capitalize;
+    }
+
+    .author {
+        display: flex;
+        align-items: center;
+
+        img {
+            max-height: 50px;
+        }
+
+        .separator {
+            width: 1px;
+            height: 40px;
+            margin: 0 20px;
+            border-left: 1px solid $white;
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+    }
+}
+
+#pre-footer {
+
+    h2, h3, h4, p, ul li, ol li {
+        color:$dkgrey;
+    }
+
+    h2 {
+        font-size: 82px;
+        line-height: 100%;
+        margin-bottom: 30px !important;
+
+        @include respond(tab-port) {
+            font-size: 62px;
+        }
+
+        @include respond(phone) {
+            font-size: 45px;
+        }
+    }
+
+    p.subhead {
+        font-size: 32px;
+        line-height: 125%;
+    }
+
+    .pre-footer-contact {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @include respond(phone) {
+            flex-direction: column;
+        }
+
+        .contact-block-left {
+            margin-right: 30px;
+
+            @include respond(phone) {
+                margin-right: 0 !important;
+                margin-bottom: 30px !important;
+            }
+        }
+
+        .contact-block-right {
+            p {
+                margin-bottom: 0;
+                display: flex;
+                align-items: center;
+                
+                a {
+                    color:inherit;
+                }
+
+                span.icon-right-arrow {
+                    margin-left: 10px;
+                    font-size: 24px;
+                    color: $black;
+                }
+            }
+        }
+    }
+}

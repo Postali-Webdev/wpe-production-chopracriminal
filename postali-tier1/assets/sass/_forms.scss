@@ -1,0 +1,74 @@
+.gform_wrapper {
+    padding: 50px 50px 25px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    background: $blk;
+
+    @include respond(tab-port) {
+        padding:30px 30px 20px;
+    }
+
+    .gform_validation_errors {
+        h2 {
+            margin: 0 !important;
+        }
+    }
+
+    .gform_required_legend {
+        display: none;
+    }
+
+    .gfield {
+        input {
+            padding:12px !important;
+        }
+
+        &.gfield_error {
+            label {
+                color: $white !important
+            }
+        }
+    }
+
+    label {
+        color:$white;
+        text-transform: none !important;
+        font-size: 14px !important;
+        font-weight: normal !important;
+        font-family: $sans;
+
+    }
+
+    .gfield_required {
+        color: $white !important;
+    }
+
+    p.gform_required_legend {
+        color:$white;
+        font-size: 12px;
+    }
+
+    input[type="submit"] {
+        text-transform: none !important;
+        font-weight: bold !important;
+        border:none;
+        padding: 15px 20px;
+        display: block;
+        width: 100%;
+        transition:$trans;
+        white-space: break-spaces;
+        line-height: 130% !important;
+        -webkit-appearance: none;
+        -webkit-border-radius: 0;
+        background: $gold-gradient;
+        text-transform: uppercase !important;
+        font-family: $sans;
+        font-size: 16px;
+        cursor: pointer;
+        &:hover {
+            background: $white;
+            color: $blk;
+        }
+    }
+}
